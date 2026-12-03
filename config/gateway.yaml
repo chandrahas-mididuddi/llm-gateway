@@ -1,0 +1,37 @@
+# Model catalogue. Prices are per 1,000 tokens, demo rates only.
+# The model ids are stand-ins for tiers, not real provider model names.
+models:
+  cheap-small:
+    tier: cheap
+    price_in_per_1k: 0.0005
+    price_out_per_1k: 0.0015
+  cheap-small-2:
+    tier: cheap
+    price_in_per_1k: 0.0008
+    price_out_per_1k: 0.002
+  balanced-mid:
+    tier: balanced
+    price_in_per_1k: 0.003
+    price_out_per_1k: 0.009
+  balanced-mid-2:
+    tier: balanced
+    price_in_per_1k: 0.004
+    price_out_per_1k: 0.012
+  frontier-large:
+    tier: frontier
+    price_in_per_1k: 0.015
+    price_out_per_1k: 0.045
+  frontier-large-2:
+    tier: frontier
+    price_in_per_1k: 0.02
+    price_out_per_1k: 0.06
+
+# Fallback order per tier: first is primary, the rest are fallbacks.
+tiers:
+  cheap: [cheap-small, cheap-small-2]
+  balanced: [balanced-mid, balanced-mid-2]
+  frontier: [frontier-large, frontier-large-2]
+
+cache:
+  similarity_threshold: 0.85
+  ttl_seconds: 3600

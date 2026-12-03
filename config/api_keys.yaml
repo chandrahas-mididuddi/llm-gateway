@@ -1,0 +1,12 @@
+# Demo API keys. These are demo keys for a local demo, not real secrets.
+# Rotate them before any real deployment, and never commit real keys.
+keys:
+  - key: demo-key-123
+    project: demo
+    budget_usd: 5.0
+  - key: demo-key-small
+    project: demo-small
+    budget_usd: 0.01
+  - key: demo-key-empty
+    project: demo-empty
+    budget_usd: 0.0
